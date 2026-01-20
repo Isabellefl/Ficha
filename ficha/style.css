@@ -1,0 +1,75 @@
+/* Estilo para o corpo da página */
+body {
+    font-family: sans-serif;
+    background-color: #000000;
+    background-image: url(https://i.postimg.cc/HWq6tfyC/pexels-olgalioncat-7245338.jpg);
+    background-size: cover;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Estilo para o contêiner principal da ficha */
+.ficha-container {
+    background-color: #fadadd;
+    border-radius: 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Estilo para a imagem do personagem */
+.personagem-foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%; 
+    border: 3px solid #ff1493;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+/* Estilos para os títulos */
+.personagem-nome {
+    color: #ff1493;
+    font-size: 2.5em;
+    margin: 10px 0 5px;
+}
+
+.personagem-titulo {
+    color: #ffffff;
+    font-size: 1.3em;
+    font-style: serif;
+    margin: 0;
+}
+
+/* Estilo para a biografia */
+.ficha-bio p {
+    line-height: 1.6;
+    color: #ff1493;
+}
+
+/* Estilo para a lista de habilidades */
+.ficha-habilidades h3 {
+    margin-top: 20px;
+    color: #ffffff;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 5px;
+}
+
+.ficha-habilidades ul {
+    list-style: none;
+    padding: 0;
+}
+
+.ficha-habilidades li {
+    background-color: #f9f9f9;
+    border: 1px solid #ff1493;
+    margin-bottom: 8px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
